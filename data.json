@@ -5,70 +5,160 @@
       "name": "Iphone 14 Pro Max",
       "price": 150000,
       "brand": "Apple",
-      "category": "Smart Phone"
+      "category": "Smart Phone",
+      "image": "https://m.media-amazon.com/images/I/71T5NVOgbpL._UF1000,1000_QL80_.jpg"
     },
     {
       "id": 2,
       "name": "Samsung Galaxy S23 Ultra",
       "price": 140000,
       "brand": "Samsung",
-      "category": "Smart Phone"
+      "category": "Smart Phone",
+      "image": "https://static0.pocketnowimages.com/wordpress/wp-content/uploads/2023/02/li-samsung-galaxy-s23-ultra-14.jpg"
     },
     {
       "id": 3,
       "name": "OnePlus 11",
       "price": 90000,
       "brand": "OnePlus",
-      "category": "Smart Phone"
+      "category": "Smart Phone",
+      "image": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc3/oneplus_11_and_buds_pro_2.jpg"
     },
     {
       "id": 4,
       "name": "Google Pixel 7 Pro",
       "price": 85000,
       "brand": "Google",
-      "category": "Smart Phone"
+      "category": "Smart Phone",
+      "image": "https://cybershack.com.au/wp-content/uploads/2024/11/Google-IO-2022.jpg"
     },
     {
       "id": 5,
       "name": "Sony WH-1000XM5",
       "price": 35000,
       "brand": "Sony",
-      "category": "Headphones"
+      "category": "Headphones",
+      "image": "https://metapod.com/cdn/shop/files/sony-wh-1000xm5-noise-cancelling-wireless-headphones-34338795192516.jpg?v=1754022978&width=1500"
     },
     {
       "id": 6,
       "name": "Bose QuietComfort 45",
       "price": 30000,
       "brand": "Bose",
-      "category": "Headphones"
+      "category": "Headphones",
+      "image": "https://assets.bose.com/content/dam/cloudassets/Bose_DAM/Web/consumer_electronics/global/products/headphones/qc45/product_silo_images/QC45_PDP_Ecom-Gallery-W02.png/jcr:content/renditions/cq5dam.web.1920.1920.png"
     },
     {
       "id": 7,
       "name": "Apple MacBook Pro 16\"",
       "price": 250000,
       "brand": "Apple",
-      "category": "Laptop"
+      "category": "Laptop",
+      "image": "https://photos5.appleinsider.com/gallery/45240-88149-The-new-MacBook-Pro-16-inch-xl.jpg"
     },
     {
       "id": 8,
       "name": "Dell XPS 13",
       "price": 120000,
       "brand": "Dell",
-      "category": "Laptop"
+      "category": "Laptop",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/24432609/236524_Dell_XPS_13_AKrales_0016.jpg?quality=90&strip=all&crop=16.666666666667,0,66.666666666667,100"
     },
     {
       "id": 9,
       "name": "HP Spectre x360",
       "price": 110000,
       "brand": "HP",
-      "category": "Laptop"
+      "category": "Laptop",
+      "image": "https://www.notebookcheck.net/fileadmin/_processed_/7/c/csm_hp-spectre-x360-14-oled_402b105502.jpg"
     },
     {
       "id": 10,
       "name": "Asus ROG Zephyrus G14",
       "price": 130000,
       "brand": "Asus",
-      "category": "Laptop"
+      "category": "Laptop",
+      "image": "https://rog.asus.com/media/170728681833.jpg"
+    },
+    {
+      "id": 11,
+      "name": "Apple iPad Pro 12.9\" (6th Gen)",
+      "price": 130000,
+      "brand": "Apple",
+      "category": "Tablet",
+      "image": "https://i.guim.co.uk/img/media/92be7527a2f60d634d3a16e47a11aa7241218c5c/0_0_4216_2530/master/4216.jpg?width=1200&quality=85&auto=format&fit=max&s=1908a485aabd7c57aaea257340f833e4"
+    },
+    {
+      "id": 12,
+      "name": "Samsung Galaxy Tab S9 Ultra",
+      "price": 125000,
+      "brand": "Samsung",
+      "category": "Tablet",
+      "image": "https://static0.anpoimages.com/wordpress/wp-content/uploads/2023/08/samsung-galaxy-tab-s9-ultra-plants.jpg"
+    },
+    {
+      "id": 13,
+      "name": "Apple Watch Ultra 2",
+      "price": 90000,
+      "brand": "Apple",
+      "category": "Smart Watch",
+      "image": "https://alephksa.com/cdn/shop/files/Apple_Watch_Ultra_2_49mm_Natural_Titanium_Trail_Loop_Blue_PDP_Image_Position_1__en-ME_4b47a71e-cfd9-40c2-bd1b-acfcaea7401a.jpg?v=1727247394&width=1445"
+    },
+    {
+      "id": 14,
+      "name": "Garmin Fenix 7",
+      "price": 85000,
+      "brand": "Garmin",
+      "category": "Smart Watch",
+      "image": "https://cdn.mos.cms.futurecdn.net/ddTFxKdEmVtienAD83jP8B.jpg"
+    },
+    {
+      "id": 15,
+      "name": "Logitech MX Mechanical Keyboard",
+      "price": 18000,
+      "brand": "Logitech",
+      "category": "Accessories",
+      "image": "https://i.insider.com/62fba7d0c87abe0018c2b01a?width=700"
+    },
+    {
+      "id": 16,
+      "name": "Razer DeathAdder V3 Pro Mouse",
+      "price": 12000,
+      "brand": "Razer",
+      "category": "Accessories",
+      "image": "https://www.gamingstorekh.com/Content/Upload/Item/3a9eef9d-133d-4dda-ae30-94440ef64a82.jpg"
+    },
+    {
+      "id": 17,
+      "name": "LG UltraFine 5K Monitor",
+      "price": 95000,
+      "brand": "LG",
+      "category": "Monitor",
+      "image": "https://www.lgnewsroom.com/wp-content/uploads/2016/10/LG-UltraFine-5K-Monitor-scaled.jpg"
+    },
+    {
+      "id": 18,
+      "name": "Samsung Odyssey G9",
+      "price": 130000,
+      "brand": "Samsung",
+      "category": "Monitor",
+      "image": "https://img.global.news.samsung.com/global/wp-content/uploads/2023/07/Odyssey-OLED-G9_Top-Industry-Review_main1.jpg"
+    },
+    {
+      "id": 19,
+      "name": "Sony PlayStation 5",
+      "price": 80000,
+      "brand": "Sony",
+      "category": "Gaming Console",
+      "image": "https://m.media-amazon.com/images/I/71vWi5Iuz3L.jpg"
+    },
+    {
+      "id": 20,
+      "name": "Microsoft Xbox Series X",
+      "price": 75000,
+      "brand": "Microsoft",
+      "category": "Gaming Console",
+      "image": "https://i5.walmartimages.com/seo/Microsoft-Xbox-Series-X-1TB-SSD-Gaming-Console-with-1-Xbox-Wireless-Controller-Black-2160p-Resolution-8K-HDR-Wi-Fi-w-Batteries_7731b7a3-2b2c-4cdd-b79a-56958896fc7c.7579fef99ebf8da06c02e6a2ecb62f4f.jpeg"
     }
   ]
 }
